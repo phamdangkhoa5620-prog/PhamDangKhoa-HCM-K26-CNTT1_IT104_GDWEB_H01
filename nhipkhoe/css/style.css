@@ -134,7 +134,7 @@ logo {
 
 .stat {
   /* HOAN_THIEN */
-flex: 1;
+  flex: 1;
 }
 
 /* ===== Có sẵn: bảng, form, chân trang, trang trí (không chấm điểm, không cần sửa) ===== */
@@ -317,3 +317,55 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+/* Mobile: quy tắc gốc */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.card {
+  flex-basis: 100%;
+  min-width: 0;
+}
+
+.header-inner {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.main-nav ul {
+  flex-wrap: wrap;
+}
+
+.stats {
+  flex-direction: column;
+}
+
+.trial-form input,
+.trial-form select,
+.trial-form textarea {
+  max-width: 100%;
+}
+
+/* Từ 768px */
+@media (min-width: 768px) {
+  .card {
+    flex-basis: 48%;
+  }
+
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .stats {
+    flex-direction: row;
+  }
+}
+
+/* Từ 1024px */
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: 23%;
+  }
+}
