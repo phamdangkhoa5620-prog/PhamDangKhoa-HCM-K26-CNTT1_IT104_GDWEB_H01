@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Đăng ký tập thử – Nhịp Khỏe Gym</title>
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Nhịp Khỏe Gym</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html#lop-tap">Lớp tập</a></li>
+          <li><a href="index.html#lich-tap">Lịch tập</a></li>
+          <li><a href="dang-ky.html">Tập thử</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-cta" href="dang-ky.html">Tập thử miễn phí</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Đăng ký tập thử</h1>
+    <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action cho form -->
+    <form class="trial-form">
+      <p>
+        <label for="ho-ten">Họ tên</label>
+        <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
+      </p>
+      <p>
+        <label for="">Số điện thoại</label>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô dien_thoai -->
+      </p>
+      <p>
+        <label for="ngay-tap">Ngày tập thử</label>
+        <input type="date" id="ngay-tap" name="ngay_tap" required>
+      </p>
+      <p>
+        <label for="">Lớp muốn thử</label>
+        <select id="lop" name="lop">
+          <option value="">-- Chọn --</option>
+          <!-- HOAN_THIEN (Mục 4.3): điền for, thêm required cho select và 3 option -->
+        </select>
+      </p>
+      <p>
+        <label for="">Tuổi</label>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô tuoi -->
+      </p>
+      <p>
+        Khung giờ:
+        <input type="radio" id="khung-gio-sang" name="khung_gio" value="sang"> <label for="khung-gio-sang">Sáng</label>
+        <!-- HOAN_THIEN (Mục 4.3): radio Chiều, Tối (Tối chọn sẵn) -->
+      </p>
+      <p>
+        Mục tiêu:
+        <input type="checkbox" id="muc-tieu-giam-can" name="muc_tieu" value="giam-can"> <label
+          for="muc-tieu-giam-can">Giảm cân</label>
+        <input type="checkbox" id="muc-tieu-tang-co" name="muc_tieu" value="tang-co"> <label for="muc-tieu-tang-co">Tăng
+          cơ</label>
+      </p>
+      <p>
+        <label for="">Tình trạng sức khỏe</label>
+        <textarea id="suc-khoe" name="suc_khoe" rows="4"></textarea>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, thêm maxlength="200" cho textarea -->
+      </p>
+      <p>
+        <!-- HOAN_THIEN (Mục 4.3): nút gửi -->
+      </p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h3>Nhịp Khỏe Gym</h3>
+        <p>Nhịp Khỏe Gym – 120 Nguyễn Trãi, Hà Nội</p>
+      </div>
+      <div class="footer-col">
+        <h3>Liên hệ</h3>
+        <p><a href="https://www.facebook.com/nhipkhoe.demo" target="_blank" rel="noopener">Facebook Nhịp Khỏe Gym</a>
+        </p>
+      </div>
+      <div class="footer-col">
+        <h3>Bản tin</h3>
+        <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+        <form class="newsletter">
+          <label for="">Nhận ưu đãi qua email</label>
+          <input type="email" id="email-tin" placeholder="email@vidu.com">
+          <button type="submit">Đăng ký</button>
+        </form>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

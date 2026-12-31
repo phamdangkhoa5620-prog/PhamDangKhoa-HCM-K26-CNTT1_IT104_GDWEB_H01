@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Nhịp Khỏe GYM - Phòng tập cho mọi người</title>
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, title, liên kết css/style.css -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+  <header class="site-header"> <!-- doi thanh header -->
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Nhịp Khỏe Gym</a>
+      <nav class="main-nav"> <!-- doi thanh nav -->
+        <ul>
+          <li><a href="index.html#lop-tap">Lớp tập</a></li>
+          <li><a href="index.html#lich-tap">Lịch tập</a></li>
+          <li><a href="dang-ky.html">Tập thử</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-cta" href="dang-ky.html">Tập thử miễn phí</a>
+    </div>
+  </header>
+
+  <main class="container"> <!-- doi thanh main -->
+    <h1>Khỏe hơn mỗi tuần</h1>
+    <div class="banner-wrap">
+      <img class="banner" src="images/banner.jpg" alt="Ảnh giới thiệu Nhịp Khỏe Gym" width="1200" height="400">
+      <p class="banner-caption">Mở cửa 5:30 – 22:00 mỗi ngày</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>1.200+</strong><span>hội viên</span></div>
+      <div class="stat"><strong>25</strong><span>huấn luyện viên</span></div>
+      <div class="stat"><strong>40</strong><span>lớp mỗi tuần</span></div>
+    </div>
+
+    <section id="lop-tap">
+      <h2 class="section-title">Lớp tập nổi bật</h2>
+      <div class="card-list">
+        <article class="card">
+          <img src="images/lop-tap-1.jpg" width="600" height="400" alt="yoga">
+          <h3>Yoga</h3>
+          <p>Dẻo dai, giảm căng thẳng.</p>
+          <div class="card-meta">
+            <span>60 phút</span>
+            <span>HLV Mai</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/lop-tap-2.jpg" width="600" height="400" alt="boxing">
+          <h3>Boxing</h3>
+          <p>Đốt mỡ, tăng phản xạ.</p>
+          <div class="card-meta">
+            <span>45 phút</span>
+            <span>HLV Hùng</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/lop-tap-3.jpg" width="600" height="400" alt="zumba">
+          <h3>Zumba</h3>
+          <p>Nhảy theo nhạc sôi động.</p>
+          <div class="card-meta">
+            <span>50 phút</span>
+            <span>HLV Lan</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/lop-tap-4.jpg" width="600" height="400" alt="hiit">
+          <h3>HIIT</h3>
+          <p>Cường độ cao, ngắt quãng.</p>
+          <div class="card-meta">
+            <span>30 phút</span>
+            <span>HLV Nam</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="lich-tap">
+      <table>
+        <caption>Lịch tập lớp nhóm</caption>
+        <thead>
+          <tr>
+            <th scope="col">Khung giờ</th>
+            <th scope="col">thứ 2 4 6</th>
+            <th scope="col">thứ 3 5 7</th>
+            <th scope="col">chủ nhật</th>
+
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>06:00</th>
+            <td>Yoga</td>
+            <td>Cardio</td>
+            <td rowspan="2">Yoga nhẹ</td>
+          </tr>
+          <tr>
+            <th>08:00</th>
+            <td>Boxing</td>
+            <td>Pilates</td>
+            <td></td>
+          </tr>
+          <tr>
+            <th>12:00</th>
+            <td colspan="3">Nghỉ trưa</td>
+
+          </tr>
+          <tr>
+            <th>06:00</th>
+            <td>Yoga</td>
+            <td>Cardio</td>
+            <td>Yoga nhẹ</td>
+          </tr>
+          <tr>
+            <th>17:30</th>
+            <td>Hiit</td>
+            <td>Boxing</td>
+            <td>Zumba</td>
+          </tr>
+          <tr>
+            <th>19:30</th>
+            <td>cardio</td>
+            <td>Yoga</td>
+            <td>Nghỉ</td>
+          </tr>
+
+        </tbody>
+        <tfoot>
+          <tr>
+            <th colspan="4">Hội viên được tham gia mọi lớp nhóm miễn phí</th>
+          </tr>
+        </tfoot>
+      </table>
+      <!-- HOAN_THIEN (Mục 4.1, 4.2): tiêu đề "Lịch tập trong tuần" và bảng -->
+    </section>
+  </main>
+
+  <footer class="site-footer"> <!-- doi thanh footer -->
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h3>Nhịp Khỏe Gym</h3>
+        <p>Nhịp Khỏe Gym – 120 Nguyễn Trãi, Hà Nội</p>
+      </div>
+      <div class="footer-col">
+        <h3>Liên hệ</h3>
+        <p><a href="https://www.facebook.com/nhipkhoe.demo" target="_blank" rel="noopener">Facebook Nhịp Khỏe Gym</a>
+        </p>
+      </div>
+      <div class="footer-col">
+        <h3>Bản tin</h3>
+        <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+        <form class="newsletter">
+          <label for="">Nhận ưu đãi qua email</label>
+          <input type="email" id="email-tin" placeholder="email@vidu.com">
+          <button type="submit">Đăng ký</button>
+        </form>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
